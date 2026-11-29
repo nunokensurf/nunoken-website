@@ -17,7 +17,7 @@
   <meta property="og:url" content="https://nunoken.com/en/handball-arena/">
   <meta property="og:image" content="https://nunoken.com/handball-arena/match-en.jpg">
   <link rel="stylesheet" href="../../assets/styles.css?v=20261127">
-  <link rel="stylesheet" href="../../assets/handball-arena.css?v=20261127-events">
+  <link rel="stylesheet" href="../../assets/handball-arena.css?v=20261129-guide">
   <script src="../../assets/site.js?v=20261110" defer></script>
 </head>
 <body class="product-page arena-product">
@@ -28,6 +28,7 @@
       <nav class="site-nav" aria-label="On this page">
         <a href="#play">Gameplay</a>
         <a href="#events">Court events</a>
+        <a href="#controls">Controls</a>
         <a href="#friends">Multiplayer</a>
       </nav>
       <a class="arena-language" href="../../handball-arena/" lang="ja" hreflang="ja">日本語</a>
@@ -77,6 +78,20 @@
       </div>
     </section>
 
+    <section id="controls" class="section-pad" aria-labelledby="controls-title">
+      <div class="container">
+        <div class="section-heading">
+          <h2 id="controls-title">Controls and practice</h2>
+          <p>Hold your iPhone in landscape and open Tutorial from the title screen. Choose Practice All Controls to try moving, passing, shooting, tackling, and making a save.</p>
+        </div>
+        <div class="arena-cards">
+          <article><h3>Move and pass</h3><p>Use the left stick to move. Your player dribbles automatically when carrying the ball. Tap Pass to find a teammate.</p></article>
+          <article><h3>Shoot</h3><p>Tap Shoot. Choose a jump or step throw, choose a shot type, pick a goal zone, then tap Throw.</p></article>
+          <article><h3>Defend and save</h3><p>Get in front of the ball carrier to tackle. In a goalkeeper showdown, pick the zones you want to cover and tap Save.</p></article>
+        </div>
+      </div>
+    </section>
+
     <section id="events" class="arena-events section-pad section-dark" aria-labelledby="events-title">
       <div class="container">
         <div class="section-heading inverse">
@@ -112,8 +127,8 @@
     <section id="friends" class="section-pad" aria-labelledby="friends-title">
       <div class="container">
         <div class="section-heading">
-          <h2 id="friends-title">Matches and tournaments with friends</h2>
-          <p>The host creates a room and shares an invite code. Multiplayer requires a separately running room server and devices connected to the same Wi-Fi network.</p>
+          <h2 id="friends-title">How to play with friends</h2>
+          <p>Open Online Match for a head-to-head game with a friend, an invite-only tournament, or live spectating.</p>
         </div>
         <div class="arena-friends-grid">
           <dl class="arena-modes">
@@ -127,7 +142,47 @@
             <figcaption>Open Online Match from the title menu to create or join a room</figcaption>
           </figure>
         </div>
-        <a class="text-link" href="../../handball-arena/support/#english">How to connect for multiplayer <span aria-hidden="true">→</span></a>
+        <div class="arena-guide">
+          <article id="online-setup">
+            <h3>Connect to a room server</h3>
+            <ol>
+              <li>Connect the Mac running the room server and every player’s and spectator’s iPhone to the same Wi-Fi network. If someone already runs a server, ask them for its address.</li>
+              <li>To run your own server on a Mac, you need Python 3.10 or later and the room server files. In Terminal, open the folder containing <code>server.py</code> and run:
+                <pre><code>python3 server.py --host 0.0.0.0 --port 8765</code></pre>
+              </li>
+              <li>On the Mac, find the IPv4 address under System Settings → Wi-Fi → Details → TCP/IP. Under Online Match, enter the Server Address in the form <code>tcp://192.168.0.10:8765</code>, replacing the example IP with the Mac’s address. Enter a Player Name.</li>
+              <li>Allow local network access when your iPhone asks. Leave the server running for the entire match or tournament.</li>
+            </ol>
+            <p><a href="../../handball-arena/support/#english">Contact support</a> for help getting the server files or connecting.</p>
+          </article>
+          <article id="online-duel">
+            <h3>Play a friend one-on-one</h3>
+            <ol>
+              <li>The <strong>host</strong> taps Create 1 vs 1 and Copy Invite, then sends the copied text to their friend. It includes the server address and a six-character room code.</li>
+              <li>The <strong>friend</strong> copies the full invitation, opens Online Match, taps Paste Invite, then taps Join as Player. The address and room code can also be entered manually.</li>
+              <li>When both players have joined, the host taps Start Match. Move your field player with the left stick, choose a target, and tap Shoot. Goalkeepers defend automatically.</li>
+            </ol>
+          </article>
+          <article id="online-tournament">
+            <h3>Host a private tournament or league</h3>
+            <ol>
+              <li>Tap Create Tournament for knockout rounds or Create League for round-robin play.</li>
+              <li>Use Copy Invite to invite between two and eight players, including the host. Wait until everyone has tapped Join as Player, then tap Start Match.</li>
+              <li>After each game, check the schedule and tap Next Match. In a league, a win earns three points and a draw earns one.</li>
+            </ol>
+          </article>
+          <article id="online-watch">
+            <h3>Watch your friends play</h3>
+            <ol>
+              <li>Copy the invitation sent by the host. Open Online Match and tap Paste Invite.</li>
+              <li>Tap Watch to enter as a spectator. Up to 12 spectators can watch live without using a player slot.</li>
+            </ol>
+          </article>
+          <article id="online-help">
+            <h3>If you can’t connect</h3>
+            <p>Check that the server is running, that everyone is using the same Wi-Fi, and that the address and code are correct. On iPhone, go to Settings → Privacy &amp; Security → Local Network and allow Handball Arena to connect.</p>
+          </article>
+        </div>
       </div>
     </section>
   </main>

@@ -17,7 +17,7 @@
   <meta property="og:url" content="https://nunoken.com/handball-arena/">
   <meta property="og:image" content="https://nunoken.com/handball-arena/match-ja.jpg">
   <link rel="stylesheet" href="../assets/styles.css?v=20261127">
-  <link rel="stylesheet" href="../assets/handball-arena.css?v=20261127-events">
+  <link rel="stylesheet" href="../assets/handball-arena.css?v=20261129-guide">
   <script src="../assets/site.js?v=20261110" defer></script>
 </head>
 <body class="product-page arena-product">
@@ -28,6 +28,7 @@
       <nav class="site-nav" aria-label="ページ内ナビゲーション">
         <a href="#play">ゲーム内容</a>
         <a href="#events">ハプニング</a>
+        <a href="#controls">操作ガイド</a>
         <a href="#friends">対戦・大会</a>
       </nav>
       <a class="arena-language" href="../en/handball-arena/" lang="en" hreflang="en">English</a>
@@ -77,6 +78,20 @@
       </div>
     </section>
 
+    <section id="controls" class="section-pad" aria-labelledby="controls-title">
+      <div class="container">
+        <div class="section-heading">
+          <h2 id="controls-title">操作ガイド</h2>
+          <p>iPhoneを横向きにして、タイトル画面の「チュートリアル」を開きます。「すべての操作を練習」で移動からセーブまで試せます。</p>
+        </div>
+        <div class="arena-cards">
+          <article><h3>移動・パス</h3><p>左のスティックで移動。ボールを持って走ると自動でドリブルします。右の「パス」で味方につなぎます。</p></article>
+          <article><h3>シュート</h3><p>「シュート」→ジャンプかステップ→球筋→ゴールのコースの順に選び、「投げる」でシュートします。</p></article>
+          <article><h3>守備・セーブ</h3><p>ボールを持つ相手の正面に入り、「タックル」で止めます。キーパー対決では止めたいマスを選び、「セーブ」を押します。</p></article>
+        </div>
+      </div>
+    </section>
+
     <section id="events" class="arena-events section-pad section-dark" aria-labelledby="events-title">
       <div class="container">
         <div class="section-heading inverse">
@@ -112,8 +127,8 @@
     <section id="friends" class="section-pad" aria-labelledby="friends-title">
       <div class="container">
         <div class="section-heading">
-          <h2 id="friends-title">友達との対戦・大会・観戦</h2>
-          <p>主催者が部屋を作り、招待コードを共有します。通信対戦には、同じWi-Fiと別途起動した対戦サーバーが必要です。</p>
+          <h2 id="friends-title">通信対戦の遊び方</h2>
+          <p>「通信対戦」から、友だちと1対1で対戦したり、招待制の大会を開いたりできます。自分が出場せずに観戦することもできます。</p>
         </div>
         <div class="arena-friends-grid">
           <dl class="arena-modes">
@@ -127,7 +142,47 @@
             <figcaption>タイトル画面の「通信対戦」から部屋を作成・参加</figcaption>
           </figure>
         </div>
-        <a class="text-link" href="support/#support">通信対戦の接続方法を見る <span aria-hidden="true">→</span></a>
+        <div class="arena-guide">
+          <article id="online-setup">
+            <h3>対戦サーバーに接続する</h3>
+            <ol>
+              <li>対戦サーバーを動かすMacと、参加者・観戦者のiPhoneを同じWi-Fiにつなぎます。すでにサーバーを動かしている人がいれば、その人から接続先を受け取ります。</li>
+              <li>自分のMacで立ち上げる場合は、Python 3.10以降とサーバーファイル一式が必要です。ターミナルで <code>server.py</code> のあるフォルダを開いて実行します。
+                <pre><code>python3 server.py --host 0.0.0.0 --port 8765</code></pre>
+              </li>
+              <li>Macの「システム設定」→「Wi-Fi」→「詳細」→「TCP/IP」でIPv4アドレスを確認します。ゲームの「通信対戦」の「サーバーアドレス」に、<code>tcp://192.168.0.10:8765</code> のように入力します。数字は実際のIPv4アドレスに置き換え、選手名も入力します。</li>
+              <li>iPhoneで「ローカルネットワーク」へのアクセスを求められたら許可します。サーバーは試合が終わるまで起動したままにします。</li>
+            </ol>
+            <p>サーバーファイルの入手や接続方法については、<a href="support/#support">サポート窓口</a>にお問い合わせください。</p>
+          </article>
+          <article id="online-duel">
+            <h3>友だちと1対1で対戦する</h3>
+            <ol>
+              <li><strong>主催者</strong>は「1対1の部屋を作る」→「招待をコピー」を押し、コピーした内容を友だちに送ります。招待にはサーバーアドレスと6文字の部屋コードが入っています。</li>
+              <li><strong>友だち</strong>は招待の全文をコピーし、タイトル画面から「通信対戦」→「招待を貼り付け」→「対戦に参加」を押します。アドレスと部屋コードを手入力しても参加できます。</li>
+              <li>双方が入室したら、主催者が「試合を始める」を押します。左のスティックでコート選手を動かし、コースを選んで「シュート」。キーパーは自動で守ります。</li>
+            </ol>
+          </article>
+          <article id="online-tournament">
+            <h3>プライベート大会を開く</h3>
+            <ol>
+              <li>勝ち上がり式なら「トーナメントを主催」、全員が互いに対戦するなら「リーグ戦を主催」を選びます。</li>
+              <li>「招待をコピー」で出場者を招待します。定員は主催者を含めて2〜8人です。全員が「対戦に参加」で入室してから、主催者が「試合を始める」を押します。</li>
+              <li>試合が終わったら、対戦表を確認して主催者が「次の試合」を押します。リーグでは勝ち3点、引き分け1点が入ります。</li>
+            </ol>
+          </article>
+          <article id="online-watch">
+            <h3>友だちの試合を観戦する</h3>
+            <ol>
+              <li>主催者から届いた招待をコピーし、「通信対戦」→「招待を貼り付け」を押します。</li>
+              <li>「観戦する」を押すと、観戦者として入室します。試合が進む様子をリアルタイムに見られます。観戦者は最大12人で、選手枠は使いません。</li>
+            </ol>
+          </article>
+          <article id="online-help">
+            <h3>つながらないとき</h3>
+            <p>サーバーが起動中か、全員が同じWi-Fiにつながっているか、アドレスと部屋コードが正しいかを順に確認します。iPhoneでは「設定」→「プライバシーとセキュリティ」→「ローカルネットワーク」でHandball Arenaのアクセスを許可してください。</p>
+          </article>
+        </div>
       </div>
     </section>
   </main>

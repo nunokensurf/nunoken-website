@@ -59,3 +59,23 @@
 @media (max-width: 760px) {
   .arena-cards, .arena-friends-grid { grid-template-columns: minmax(0, 1fr); }
 }
+
+.arena-guide {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 36px;
+}
+
+.arena-guide article { padding: clamp(18px, 3vw, 30px); border: 1px solid var(--line); background: var(--white); }
+.arena-guide article:first-child, .arena-guide article:last-child { grid-column: 1 / -1; }
+.arena-guide h3 { margin-top: 0; }
+.arena-guide ol { padding-inline-start: 1.5em; }
+.arena-guide li + li { margin-top: 0.7em; }
+.arena-guide pre { max-width: 100%; overflow-x: auto; padding: 12px; background: #f2eeeb; }
+.arena-guide code { overflow-wrap: anywhere; }
+.arena-guide a { text-decoration: underline; text-underline-offset: 3px; }
+
+@media (max-width: 760px) {
+  .arena-guide { grid-template-columns: minmax(0, 1fr); }
+}
