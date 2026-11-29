@@ -15,6 +15,13 @@
   add("Plans", "Formules", "Tarife", "Planes");
   add("Turn records into", "Transformer les données en", "Aus Aufzeichnungen wird", "Convierte los registros en");
   add("understanding.", "compréhension.", "Verständnis.", "comprensión.");
+  add("More ways to", "Plus de façons de", "Handball auf", "Más formas de");
+  add("enjoy handball.", "profiter du handball.", "neue Arten erleben.", "disfrutar del balonmano.");
+  add("nunoken makes handball games and match analysis apps, from playing for fun to reviewing what happened on court.", "nunoken développe des jeux de handball et des applications d’analyse de match.", "nunoken entwickelt Handballspiele und Apps zur Spielanalyse.", "nunoken desarrolla juegos de balonmano y aplicaciones para analizar partidos.");
+  add("Play handball games", "Jouer au handball", "Handballspiele spielen", "Jugar al balonmano");
+  add("Enjoy the tactics of handball through games.", "Découvrez la tactique du handball en jouant.", "Erleben Sie Handballtaktik im Spiel.", "Disfruta de la táctica del balonmano jugando.");
+  add("Record and analyze matches", "Enregistrer et analyser les matchs", "Spiele erfassen und analysieren", "Registrar y analizar partidos");
+  add("Log shots and saves, then review team and player performance.", "Enregistrez les tirs et les arrêts, puis analysez les performances des équipes et des joueurs.", "Erfassen Sie Würfe und Paraden und analysieren Sie Team- und Spielerleistungen.", "Registra lanzamientos y paradas y analiza el rendimiento del equipo y de los jugadores.");
   add("nunoken builds sports analysis software that helps coaches and analysts make better decisions during and after the game.", "nunoken développe des logiciels d’analyse sportive qui aident les entraîneurs et les analystes à mieux décider pendant et après le match.", "nunoken entwickelt Sportanalyse-Software, die Trainer und Analysten während und nach dem Spiel bei besseren Entscheidungen unterstützt.", "nunoken desarrolla software de análisis deportivo para ayudar a entrenadores y analistas a tomar mejores decisiones durante y después del partido.");
   add("Explore Handball Analyzer", "Découvrir Handball Analyzer", "Handball Analyzer entdecken", "Descubrir Handball Analyzer");
   add("See the meaning", "Comprendre le sens", "Die Bedeutung", "Descubre el significado");
@@ -167,9 +174,9 @@
     es: "Handball Analyzer | Análisis de balonmano para Windows, Mac y iPad | nunoken"
   };
   const homeTitles = {
-    fr: "nunoken — Transformer les données en compréhension.",
-    de: "nunoken — Aus Aufzeichnungen wird Verständnis.",
-    es: "nunoken — Convierte los registros en comprensión."
+    fr: "nunoken — Jeux et analyse de handball",
+    de: "nunoken — Handballspiele und Spielanalyse",
+    es: "nunoken — Juegos y análisis de balonmano"
   };
   if (document.body.classList.contains("support-page")) {
     document.title = `${dictionary["Handball Analyzer support"][language]} | nunoken`;
