@@ -161,6 +161,16 @@
 
   add("Sample match report (PDF)", "Exemple de rapport de match (PDF)", "Beispiel für einen Spielbericht (PDF)", "Informe de partido de ejemplo (PDF)");
 
+  add("Record your first match", "Enregistrez votre premier match", "Erfasse dein erstes Spiel", "Registra tu primer partido");
+  add("The free plan lets you save one match. Start by recording one shot and finding it in Analysis.", "La formule gratuite permet de conserver un match. Saisissez un premier tir et vérifiez qu’il apparaît dans l’analyse.", "Mit dem kostenlosen Tarif kannst du ein Spiel speichern. Erfasse zunächst einen Wurf und prüfe ihn in der Analyse.", "El plan gratuito permite guardar un partido. Empieza registrando un lanzamiento y comprueba que aparece en el análisis.");
+  add("Set up the match", "Préparez le match", "Lege das Spiel an", "Prepara el partido");
+  add("Open New match from the home screen and enter your team and the opponent. Check the players and goalkeepers before moving on to match recording.", "Depuis l’accueil, ouvrez « New match » et indiquez votre équipe et l’adversaire. Vérifiez les joueurs et les gardiens avant de passer à la saisie.", "Öffne auf dem Startbildschirm „New match“ und gib dein Team und den Gegner ein. Überprüfe die eingesetzten Spieler und Torhüter, bevor du mit der Erfassung beginnst.", "Abre «New match» en la pantalla de inicio e introduce tu equipo y el rival. Comprueba los jugadores y los porteros antes de pasar al registro.");
+  add("Record one shot", "Saisissez un premier tir", "Erfasse einen Wurf", "Registra un lanzamiento");
+  add("Select the shooter, then enter the shot location, type, target and result.", "Sélectionnez le tireur, puis indiquez la position, le type, la cible et le résultat du tir.", "Wähle den Werfer aus und erfasse Wurfposition, Wurfart, Ziel und Ergebnis.", "Selecciona al lanzador e indica la posición, el tipo, la zona de la portería a la que apuntó y el resultado.");
+  add("Check the live analysis", "Vérifiez l’analyse en direct", "Prüfe die Live-Analyse", "Comprueba el análisis en directo");
+  add("Open Analysis from the recording screen and check the shot and goal totals in the attack statistics.", "Ouvrez « Analysis » depuis l’écran de saisie, puis vérifiez le total des tirs et des buts dans les statistiques d’attaque.", "Öffne „Analysis“ in der Erfassungsansicht und prüfe die Anzahl der Würfe und Tore in der Angriffsstatistik.", "Abre «Analysis» desde la pantalla de registro y comprueba los totales de lanzamientos y goles en las estadísticas de ataque.");
+  add("Get help with match setup", "Besoin d’aide pour préparer le match ?", "Hilfe beim Anlegen eines Spiels", "Ayuda para preparar el partido");
+
   const translateText = (root) => {
     const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
     const nodes = [];
