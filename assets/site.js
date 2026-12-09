@@ -23,12 +23,13 @@
       const page = languagePicker.dataset.page;
       const paths = { product: "/handball-analyzer/", support: "/handball-analyzer/support/" };
       const path = paths[page] || "/";
-      if (language === "ja") {
-        window.location.href = path;
-        return;
+      const destination = new URL(language === "ja" ? path : `/en${path}`, window.location.origin);
+      if (["fr", "de", "es"].includes(language)) destination.searchParams.set("lang", language);
+      const source = new URLSearchParams(window.location.search).get("from");
+      if (page === "product" && ["instagram", "x"].includes(source)) {
+        destination.searchParams.set("from", source);
       }
-      const destination = `/en${path}`;
-      window.location.href = language === "en" ? destination : `${destination}?lang=${language}`;
+      window.location.href = destination.href;
     });
   }
 

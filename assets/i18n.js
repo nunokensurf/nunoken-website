@@ -159,6 +159,8 @@
   add("This video has English text and no sound.", "La vidéo comporte du texte en anglais et n’a pas de son.", "Das Video enthält englische Texte und keinen Ton.", "El vídeo tiene texto en inglés y no tiene sonido.");
   add("Record handball matches and analyze teams, players and goalkeepers as you play. Start by saving one match free on iPad or iPhone.", "Enregistrez les actions de handball et analysez les équipes, les joueurs et les gardiens pendant le match. Enregistrez un premier match gratuitement sur iPad ou iPhone.", "Erfassen Sie Handballspiele und analysieren Sie Teams, Spieler und Torhüter während des Spiels. Speichern Sie ein Spiel kostenlos auf dem iPad oder iPhone.", "Registra partidos de balonmano y analiza equipos, jugadores y porteros durante el encuentro. Guarda un primer partido gratis en iPad o iPhone.");
 
+  add("Sample match report (PDF)", "Exemple de rapport de match (PDF)", "Beispiel für einen Spielbericht (PDF)", "Informe de partido de ejemplo (PDF)");
+
   const translateText = (root) => {
     const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
     const nodes = [];
