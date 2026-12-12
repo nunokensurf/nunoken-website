@@ -13,7 +13,10 @@
     ? taggedSource
     : instagramBio ? "instagram" : null;
 
-  if (source) {
+  const storefront = document.body.hasAttribute("data-localized-analyzer-store")
+    && ["de", "es", "fr"].includes(language) ? language : null;
+
+  if (source || storefront) {
     const productRoutes = /^\/(?:en\/|es\/|de\/)?handball-(?:analyzer|arena)\/?$/;
     const storeListings = /\/id(6832590990|6839646704)\/?$/;
     const campaignPrefixes = { "6832590990": "ha", "6839646704": "arena" };
@@ -21,14 +24,23 @@
     document.querySelectorAll("a[href]").forEach((anchor) => {
       if (anchor.getAttribute("href").startsWith("#")) return;
       const url = new URL(anchor.href);
-      if (url.origin === window.location.origin && productRoutes.test(url.pathname)) {
+      if (source && url.origin === window.location.origin && productRoutes.test(url.pathname)) {
         url.searchParams.set("from", source);
       } else if (url.hostname === "apps.apple.com") {
         const appId = url.pathname.match(storeListings)?.[1];
         if (!appId) return;
-        url.searchParams.set("pt", "129769235");
-        url.searchParams.set("ct", campaignPrefixes[appId] + "-" + source);
-        url.searchParams.set("mt", "8");
+
+        const localStorefront = appId === "6832590990" && url.pathname.startsWith("/us/")
+          ? storefront : null;
+        if (localStorefront) {
+          url.pathname = url.pathname.replace(/^\/us\//, `/${localStorefront}/`);
+        }
+        if (source) {
+          const campaign = [campaignPrefixes[appId], localStorefront, source].filter(Boolean).join("-");
+          url.searchParams.set("pt", "129769235");
+          url.searchParams.set("ct", campaign);
+          url.searchParams.set("mt", "8");
+        }
       } else {
         return;
       }
