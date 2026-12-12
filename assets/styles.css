@@ -381,6 +381,7 @@ svg { display: block; }
   .sales-flow li:nth-child(even)::after { display:none; }
   .report-showcase-grid img { height:auto; }
   .data-trust-grid,.faq-layout { gap:34px; }
+  .data-trust-grid { grid-template-columns:minmax(0,1fr); overflow-wrap:anywhere; }
   .language-panel { gap:34px; }
   .plan-actions { align-items:flex-start; flex-direction:column; }
 }
