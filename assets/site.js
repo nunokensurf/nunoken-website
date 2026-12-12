@@ -1,6 +1,21 @@
 (() => {
   "use strict";
 
+  if (document.body.hasAttribute("data-localize-legacy-analyzer")
+      && window.location.pathname === "/handball-analyzer/"
+      && !window.location.search && !window.location.hash) {
+    const locale = (window.navigator.language || "").toLowerCase();
+    const legacyLanguages = { "fr-fr": "fr", "es-es": "es" };
+    const language = legacyLanguages[locale];
+    if (language) {
+      const destination = new URL("/en/handball-analyzer/", window.location.origin);
+      destination.searchParams.set("lang", language);
+      destination.hash = "first-match";
+      window.location.replace(destination.href);
+      return;
+    }
+  }
+
   document.querySelectorAll("[data-year]").forEach((element) => {
     element.textContent = new Date().getFullYear();
   });
@@ -70,6 +85,7 @@
       const path = paths[page] || "/";
       const destination = new URL(language === "ja" ? path : `/en${path}`, window.location.origin);
       if (["fr", "de", "es"].includes(language)) destination.searchParams.set("lang", language);
+      if (page === "product" && language === "ja") destination.searchParams.set("lang", "ja");
       if ((page === "home" || page === "product") && source) {
         destination.searchParams.set("from", source);
       }
