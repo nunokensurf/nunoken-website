@@ -28,8 +28,10 @@
     ? taggedSource
     : instagramBio ? "instagram" : null;
 
-  const storefront = document.body.hasAttribute("data-localized-analyzer-store")
-    && ["de", "es", "fr"].includes(language) ? language : null;
+  let storefront = null;
+  if (document.body.hasAttribute("data-localized-analyzer-store") && ["de", "es", "fr"].includes(language)) {
+    storefront = language === "es" && params.get("store") === "mx" ? "mx" : language;
+  }
 
   if (source || storefront) {
     const productRoutes = /^\/(?:en\/|es\/|de\/)?handball-(?:analyzer|arena)\/?$/;
