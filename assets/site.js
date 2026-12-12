@@ -34,6 +34,8 @@
           ? storefront : null;
         if (localStorefront) {
           url.pathname = url.pathname.replace(/^\/us\//, `/${localStorefront}/`);
+          // The iPad platform parameter can show an App Store error on localized listings.
+          if (url.searchParams.get("platform") === "ipad") url.searchParams.delete("platform");
         }
         if (source) {
           const campaign = [campaignPrefixes[appId], localStorefront, source].filter(Boolean).join("-");
