@@ -38,7 +38,9 @@
           if (url.searchParams.get("platform") === "ipad") url.searchParams.delete("platform");
         }
         if (source) {
-          const campaign = [campaignPrefixes[appId], localStorefront, source].filter(Boolean).join("-");
+          const video = appId === "6832590990" && localStorefront === "de" && source === "x"
+            && params.get("video") === "coach-trial" ? "coach-trial" : null;
+          const campaign = [campaignPrefixes[appId], localStorefront, source, video].filter(Boolean).join("-");
           url.searchParams.set("pt", "129769235");
           url.searchParams.set("ct", campaign);
           url.searchParams.set("mt", "8");
