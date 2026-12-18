@@ -1,0 +1,78 @@
+.site-header{background:#08151d;border-color:#26373e}
+.bench,.bench-more,.bench-stores,#film{font-family:system-ui,"Hiragino Sans",sans-serif;overflow-wrap:anywhere}
+.bench{background:radial-gradient(ellipse at 82% 40%,#124446,transparent 54%),#08151d;color:white;padding-top:clamp(32px,5vw,80px)}
+.bench-grid,.plays-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:6%;align-items:center}
+.bench-name,.goal-name,.bench-actions,.bench-links,.bench-stores .container,.bench-stores .container>div,#film form{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.bench-name{font-weight:750;font-size:clamp(18px,1.7vw,25px);letter-spacing:-.04em}
+.bench-name img{border-radius:10px}
+.bench h1{font-size:clamp(44px,5.1vw,82px);letter-spacing:-.045em;line-height:1.07;margin:.43em 0 .32em;color:white;font-weight:820;text-wrap:balance}
+:lang(ja) .bench h1{font-size:clamp(32px,4.5vw,72px);line-height:1.23;word-break:keep-all}
+.bench em{color:#cbff49;font-style:normal}
+.bench-intro p,.bench-more p{font-size:clamp(16px,1.32vw,20px);line-height:1.65;margin:0;max-width:54ch;color:#c2d3db}
+.bench-actions{margin-top:26px;gap:10px}
+.bench-actions a,.bench-stores a{padding:13px 19px;border-radius:8px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;font-size:15px;font-weight:710;min-height:48px;border:1px solid #688088;line-height:1.4}
+.bench-actions a.lime{background:#cbff49;color:#0a1b20;border-color:#cbff49}
+#show-film:before{content:"▶";font-size:12px;margin-right:10px}
+.bench-actions a:hover,.bench-stores a:hover{background:#fff;color:#0b1c26}
+.bench-links{margin-top:clamp(24px,4vw,60px);border-top:1px solid #36515a;gap:10px 36px;padding-block:18px}
+.bench-links a{font-size:15px;font-weight:600;text-decoration:none;padding:8px 0}
+.bench-links a:after{content:" ↘";color:#cbff49}
+.bench-links a:hover{text-decoration:underline}
+.goal-panel{padding:clamp(16px,2vw,32px);border-radius:20px;background:#0d2230;border:1px solid #385361;box-shadow:0 16px 40px #00121d44}
+.goal-name{font-weight:650;flex-wrap:nowrap;font-size:clamp(14px,1.3vw,19px)}
+.goal-name b{font:bold 23px/1.5 ui-monospace,monospace;color:#64ebd8}
+.period{display:flex;gap:4px;padding:4px;background:#071520;border-radius:10px;margin:16px 0 22px}
+.period button,#film button{cursor:pointer;border:0;background:transparent;color:#c6d7df;font:650 14px/1.25 system-ui;padding:9px 6px;flex:1;min-height:42px;border-radius:7px}
+.period button[aria-pressed=true]{background:#24505a;color:#fff;box-shadow:inset 0 -3px #6bf0d8}
+.net{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,1fr);aspect-ratio:1.65;gap:5px;padding:6px;border:5px solid #effbff;border-bottom:1px solid #82a1a8;border-radius:6px 6px 0 0;background:repeating-linear-gradient(45deg,#234055 0 1px,transparent 1px 10px),repeating-linear-gradient(-45deg,#234055 0 1px,transparent 1px 10px)}
+.net b{display:grid;place-items:center;background:#183549d9;color:#9fb8c7;border-radius:5px;font:700 clamp(18px,2.2vw,34px)/1 system-ui}
+.net .hot,.net .warm{background:#ff7b54;color:#251008;font-weight:850}
+.net .warm{background:#ffcd68}
+.period-view strong{display:block;font-size:clamp(20px,2vw,32px);letter-spacing:-.03em;margin:18px 0 4px;line-height:1.25}
+.bench small,.bench-more small{display:block;font-size:14px;color:#abc2ca;line-height:1.55}
+.bench-stores{background:#102733;color:white;padding:22px 0}
+.bench-stores .container{gap:16px 32px}
+.bench-stores .container>div{gap:8px}
+.bench-stores p{margin:0;flex:1 1 250px;color:#cbdae0;font-size:14px;line-height:1.6}
+.bench-more{background:#f3f5f1;color:#0c202a;padding:clamp(44px,6vw,86px) 0}
+.bench-id{font-size:13px;letter-spacing:.06em;color:#186256}
+.bench-more h2{font-size:clamp(30px,4vw,60px);letter-spacing:-.04em;line-height:1.16;text-wrap:balance;margin:.35em 0 .75em;color:inherit}
+.plays-grid{grid-template-columns:1fr 1fr;align-items:start;gap:32px}
+.plays-grid img{display:block;width:100%;aspect-ratio:1.52;object-fit:contain;background:#091522;border-radius:14px}
+.plays-grid h3{margin:22px 0 10px;font-size:clamp(22px,2vw,32px);line-height:1.25;letter-spacing:-.03em}
+.bench-more p{color:#364b53}
+.bench-more small{margin-top:22px;color:#4b636c}
+#compare{background:#08151d;color:white}
+#compare table{border-collapse:collapse;width:100%;text-align:left;table-layout:fixed}
+#compare td,#compare th{border-bottom:1px solid #35505a;padding:20px 14px;vertical-align:top;text-align:left;font-size:clamp(16px,1.5vw,22px)}
+#compare th{width:32%}
+#compare thead th{color:#9badb8;font-size:14px}
+#compare a{text-underline-offset:5px}
+#compare tbody tr:first-child{background:#173b3e;color:#cbff49}
+#compare p,#compare small{color:#c5d4df}
+#compare p{margin-top:6px;font-size:16px;max-width:68ch}
+#film{border:none;background:#08151d;color:white;width:min(96vw,520px);padding:12px 16px;border-radius:16px;max-height:96dvh}
+#film::backdrop{background:#030a10e6}
+#film form{justify-content:space-between;font-size:14px}
+#film button{background:#284352;flex:none;padding-inline:14px}
+#film video{display:block;width:100%;height:min(64dvh,760px);object-fit:contain;margin:8px auto;background:#06111e}
+.captions p{margin:8px 0;line-height:1.45;font-size:16px}
+@media(max-width:860px){
+.bench-grid,.plays-grid{grid-template-columns:1fr;gap:28px}
+.goal-panel{width:min(100%,530px);justify-self:center}
+.bench h1{font-size:clamp(36px,8vw,60px)}
+:lang(ja) .bench h1{font-size:clamp(27px,7.8vw,52px)}
+.bench-links{gap:0 20px}
+.bench-stores .container>div{display:grid;grid-template-columns:1fr 1fr;width:100%}
+.bench-stores a{padding:11px 6px}
+.bench-actions a{flex:1 1 auto;padding:12px}
+#compare thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+#compare tbody,#compare tr,#compare td,#compare th{display:block;width:100%}
+#compare tbody th{border:0;padding-bottom:0;font-size:19px}
+#compare td{padding-top:12px}
+}
+.language-picker:before{display:none}
+.language-picker select{padding:8px 12px;min-height:38px}
+.skip-link:not(:focus){visibility:visible;clip-path:inset(100%);transition:none}
+.bench h1{letter-spacing:-.035em}
+.bench-intro p{text-wrap:pretty}
