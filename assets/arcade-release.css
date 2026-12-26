@@ -14,6 +14,37 @@
 .arcade-release-screens { display: block; margin: 0; }
 .arcade-release-screens img { display: block; width: 100%; height: auto; border: 1px solid #3c4b63; border-radius: 10px; }
 .arcade-release-screens figcaption { margin-top: 8px; color: #b7cae5; font-size: 13px; }
+.arcade-reel {
+  padding-block: clamp(36px, 6vw, 72px);
+  background: #edf3fa;
+  color: #0d1728;
+}
+.arcade-reel-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 36rem) minmax(0, 18rem);
+  justify-content: center;
+  align-items: center;
+  gap: clamp(24px, 5vw, 64px);
+}
+.arcade-reel h2 { margin: 0; font-size: clamp(28px, 4vw, 48px); line-height: 1.2; }
+.arcade-reel-copy p { margin: 14px 0 0; line-height: 1.7; }
+.arcade-reel-copy p[lang="en"] { color: #495567; }
+.arcade-reel-download { flex-direction: column; align-items: start; gap: 3px; }
+.arcade-reel-download [lang="en"] { font-size: .9em; }
+.arcade-reel video {
+  display: block;
+  width: 100%;
+  max-width: 18rem;
+  height: auto;
+  aspect-ratio: 9 / 16;
+  justify-self: center;
+  border-radius: 12px;
+  background: #0d1728;
+  box-shadow: 0 14px 34px #0d172825;
+}
+@media (max-width: 620px) {
+  .arcade-reel-grid { grid-template-columns: minmax(0, 1fr); }
+}
 .arcade-feature-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-top: 30px; }
 .arcade-feature-grid h3 { margin: 0 0 6px; }
 .arcade-feature-grid p { margin: 0; line-height: 1.75; }
