@@ -5,8 +5,8 @@
 .bench-name,.goal-name,.bench-actions,.bench-links,.bench-stores .container,.bench-stores .container>div,#film form{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
 .bench-name{font-weight:750;font-size:clamp(18px,1.7vw,25px);letter-spacing:-.04em}
 .bench-name img{border-radius:10px}
-.bench h1{font-size:clamp(44px,5.1vw,82px);letter-spacing:-.045em;line-height:1.07;margin:.43em 0 .32em;color:white;font-weight:820;text-wrap:balance}
-:lang(ja) .bench h1{font-size:clamp(32px,4.5vw,72px);line-height:1.23;word-break:keep-all}
+.bench h1,.bench .bench-heading{font-size:clamp(44px,5.1vw,82px);letter-spacing:-.045em;line-height:1.07;margin:.43em 0 .32em;color:white;font-weight:820;text-wrap:balance}
+:lang(ja) .bench h1,:lang(ja) .bench .bench-heading{font-size:clamp(32px,4.5vw,72px);line-height:1.23;word-break:keep-all}
 .bench em{color:#cbff49;font-style:normal}
 .bench-intro p,.bench-more p{font-size:clamp(16px,1.32vw,20px);line-height:1.65;margin:0;max-width:54ch;color:#c2d3db}
 .bench-actions{margin-top:26px;gap:10px}
@@ -60,8 +60,8 @@
 @media(max-width:860px){
 .bench-grid,.plays-grid{grid-template-columns:1fr;gap:28px}
 .goal-panel{width:min(100%,530px);justify-self:center}
-.bench h1{font-size:clamp(36px,8vw,60px)}
-:lang(ja) .bench h1{font-size:clamp(27px,7.8vw,52px)}
+.bench h1,.bench .bench-heading{font-size:clamp(36px,8vw,60px)}
+:lang(ja) .bench h1,:lang(ja) .bench .bench-heading{font-size:clamp(27px,7.8vw,52px)}
 .bench-links{gap:0 20px}
 .bench-stores .container>div{display:grid;grid-template-columns:1fr 1fr;width:100%}
 .bench-stores a{padding:11px 6px}
@@ -74,5 +74,5 @@
 .language-picker:before{display:none}
 .language-picker select{padding:8px 12px;min-height:38px}
 .skip-link:not(:focus){visibility:visible;clip-path:inset(100%);transition:none}
-.bench h1{letter-spacing:-.035em}
+.bench h1,.bench .bench-heading{letter-spacing:-.035em}
 .bench-intro p{text-wrap:pretty}
